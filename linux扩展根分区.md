@@ -74,5 +74,3 @@ tar xvf /tmp/home.tar -C /home/
 cd /home/home/
 mv * ../
 ```
-
-![asd](./1.png)
